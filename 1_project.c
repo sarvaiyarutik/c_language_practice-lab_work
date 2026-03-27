@@ -7,7 +7,7 @@ int main() {
     printf("Enter first number: ");
     scanf("%d", &num1);
 
-    printf("Enter second number: ");
+    printf("Enter second number: ");    
     scanf("%d", &num2);
 
     // Arithmetic Operators
