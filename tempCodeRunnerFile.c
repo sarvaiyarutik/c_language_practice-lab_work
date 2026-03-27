@@ -1,29 +1,37 @@
 
-
 #include<stdio.h>
+#include<string.h>
+
 
 int main(){
 
-    float baseSalary,grossSalary,HRA,DA,TA;
+    char str[100],rev[100];
+    int length = 0, i;
 
-    baseSalary = 100;
+    printf("Enter any string :");
+    scanf("%s",&str);
 
-    HRA = 10;
+   while (str[length] != '\0')
+   {
+     length++;
+   }
 
-    DA = 5;
+   for (int  i = 0; i < length; i++)
+   {
+     rev[i] =   str[length-1-i];
+   }
 
-    TA = 8;
+   rev[length] = '\0';
+   
 
-    float HraPercentages = 100 * HRA / 100;
+   if(strcmp(str,rev) == 0){
+     printf("The given string is a Palindrome.\n");
+   }
 
-    float DaPercentages = 100 * DA / 100;
-
-    float TaPercentages = 100 * TA / 100;
-
-    grossSalary = baseSalary + HraPercentages + DaPercentages + TaPercentages;
-
-    printf("\nGross salary %,2f %F",grossSalary);
+   else{
+    printf("The given string is NOT a Palindrome.\n");
+   }
+   
 
     return 0;
-
 }

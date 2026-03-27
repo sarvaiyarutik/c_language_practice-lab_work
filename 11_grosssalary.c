@@ -22,7 +22,7 @@ int main(){
 
     grossSalary = baseSalary + HraPercentages + DaPercentages + TaPercentages;
 
-    printf("\nGross salary %.2f %F",grossSalary);
+    printf("\nGross salary %.2f %f",grossSalary);
 
     return 0;
 
