@@ -11,6 +11,14 @@ void findCube(int *ptr, int row)
 
         ptr++;
     }
+
+    
+    for (int i = 0; i < row; i++)
+    {
+        printf("\n%d ", (*ptr) * (*ptr) * (*ptr));
+
+        ptr++;
+    }
 }
 
 int main()
@@ -34,7 +42,7 @@ int main()
 
     printf("\n cube of the element\n");
 
-    findCube(&array[0][0], row);
+    findCube(&array[0], row);
 
     return 0;
 }

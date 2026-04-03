@@ -1,28 +1,54 @@
 
-#include<stdio.h>
+// #include<stdio.h>
 
-int findcode(int num);
+// int findcode(int num);
 
-int main(){
+// int main(){
 
     
 
-    int n,result;
+//     int n,result;
 
+
+//     printf("Enter any number:");
+//     scanf("%d",&n);
+
+//     result = findcode(n);
+
+//     printf("cude is %d\n",result);
+
+
+//     return 0;
+// }
+
+
+// int findcode(int num){
+
+//     return num * num * num;
+// }
+
+
+#include<stdio.h>
+
+int findsum(int num);
+
+int main(){
+
+    int number;
 
     printf("Enter any number:");
-    scanf("%d",&n);
+    scanf("%d",&number);
 
-    result = findcode(n);
+    int result = findsum(number);
 
-    printf("cude is %d\n",result);
+    printf("Cube is %d\n",result);
 
 
     return 0;
 }
 
 
-int findcode(int num){
+int findsum(int num){
 
     return num * num * num;
 }

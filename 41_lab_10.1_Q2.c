@@ -28,31 +28,60 @@
 
 // }
 
-#include <stdio.h>
+// #include <stdio.h>
 
-void a(int num);
+// void a(int num);
 
-    int main()
-{
+//     int main()
+// {
 
-    int number;
+//     int number;
 
-    printf("enter number:");
-    scanf("%d", &number);
+//     printf("enter number:");
+//     scanf("%d", &number);
 
-    a(number);
+//     a(number);
 
-    return 0;
-}
+//     return 0;
+// }
 
 
-void a(int num){
+// void a(int num){
 
-    if(num % 15 == 0){
-        printf("The given number is divisible by both 3 & 5.\n");
+//     if(num % 15 == 0){
+//         printf("The given number is divisible by both 3 & 5.\n");
+//     }
+//     else{
+//         printf("The given number is not divisible by both 3 & 5.\n");
+//     }
+
+// }
+
+#include<stdio.h>
+
+void findsum(int num){
+
+    if (num % 2 == 0)
+    {
+       printf("The given number is divisible by both 3 & 5.\n");
     }
     else{
         printf("The given number is not divisible by both 3 & 5.\n");
     }
 
+}
+
+
+int main(){
+
+    int number;
+
+    printf("Enter any number:");
+    scanf("%d",&number);
+
+    findsum(number);
+
+
+
+    return 0;
 }

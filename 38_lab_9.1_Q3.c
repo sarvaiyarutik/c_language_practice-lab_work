@@ -1,31 +1,56 @@
-#include<stdio.h>
+// #include<stdio.h>
 
+// int main(){
 
+//     char str[100];
 
-int main(){
+//     printf("Enter your string :");
+//     scanf("%s",&str);
 
-    char str[100];
+//     for (int  i = 0; str[i] != '\0'; i++)
+//     {
+//         if (str[i] >= 'a' && str[i] <= 'z')
+//         {
+//            str[i] = str[i] - 32;
+//         }
 
-    printf("Enter your string :");
-    scanf("%s",&str);
+//         else if (str[i] >= 'A' && str[i] <= 'Z')
+//         {
+//            str[i] = str[i] + 32;
+//         }
 
-    for (int  i = 0; str[i] != '\0'; i++)
+//     }
+
+//     printf("toggle case of string : %s\n",str);
+
+//     return 0;
+// }
+
+#include <stdio.h>
+
+int main()
+{
+
+    char str[50];
+    int i;
+
+    printf("Enter a string:");
+    scanf("%[^\n]", &str);
+
+    for (int i = 0; str[i] != '\0'; i++)
     {
-        if (str[i] >= 'a' && str[i] <= 'z')
+        if (str[i] >= 'A' && str[i] <= 'Z')
         {
-           str[i] = str[i] - 32;
+            str[i] = str[i] + 32;
         }
 
-        else if (str[i] >= 'A' && str[i] <= 'Z')
+        else if (str[i] >= 'a' && str[i] <= 'z')
         {
-           str[i] = str[i] + 32;
+            str[i] = str[i] - 32;
         }
-        
     }
-    
 
-    printf("toggle case of string : %s\n",str);
-
+    printf("Total result :%s",str);
 
     return 0;
 }
